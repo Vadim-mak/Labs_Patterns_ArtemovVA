@@ -1,0 +1,17 @@
+digraph G {
+rankdir=LR;
+graph [fontname="Arial", labelloc="t", label="Лабораторная работа 3: Адаптер (Adapter) и Мост (Bridge)"];
+node [shape=box, style="rounded", fontname="Arial"];
+edge [fontname="Arial"];
+"ICoordinateProvider";
+"DmsCoordinateAdapter";
+"IExternalCoordinateSource";
+"MapView";
+"IMapRenderer";
+"VectorRenderer";
+"RasterRenderer";
+"DmsCoordinateAdapter" -> "IExternalCoordinateSource" [label="адаптирует"];
+"MapView" -> "IMapRenderer" [label="использует"];
+"VectorRenderer" -> "IMapRenderer" [label="реализует"];
+"RasterRenderer" -> "IMapRenderer" [label="реализует"];
+}

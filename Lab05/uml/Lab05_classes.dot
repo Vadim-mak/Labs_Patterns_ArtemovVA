@@ -1,0 +1,13 @@
+digraph G {
+rankdir=LR;
+graph [fontname="Arial", labelloc="t", label="Лабораторная работа 5: Фасад (Facade) и Приспособленец (Flyweight)"];
+node [shape=box, style="rounded", fontname="Arial"];
+edge [fontname="Arial"];
+"InteractiveMapFacade";
+"MapSubsystem";
+"MarkerStyleFactory";
+"MarkerStyle";
+"InteractiveMapFacade" -> "MapSubsystem" [label="координирует"];
+"InteractiveMapFacade" -> "MarkerStyleFactory" [label="использует"];
+"MarkerStyleFactory" -> "MarkerStyle" [label="разделяет"];
+}

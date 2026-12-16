@@ -1,0 +1,13 @@
+digraph G {
+rankdir=LR;
+graph [fontname="Arial", labelloc="t", label="Лабораторная работа 2: Абстрактная фабрика (Abstract Factory) и Прототип (Prototype)"];
+node [shape=box, style="rounded", fontname="Arial"];
+edge [fontname="Arial"];
+"IMapThemeFactory";
+"LightMapFactory";
+"DarkMapFactory";
+"PrototypeMarker";
+"IMapThemeFactory" -> "LightMapFactory" [label="реализация"];
+"IMapThemeFactory" -> "DarkMapFactory" [label="реализация"];
+"PrototypeMarker" -> "PrototypeMarker" [label="clone"];
+}

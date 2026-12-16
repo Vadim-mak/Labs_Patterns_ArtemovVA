@@ -1,0 +1,13 @@
+digraph G {
+rankdir=LR;
+graph [fontname="Arial", labelloc="t", label="Лабораторная работа 6: Заместитель (Proxy)"];
+node [shape=box, style="rounded", fontname="Arial"];
+edge [fontname="Arial"];
+"IMapDataSource";
+"RemoteMapDataSource";
+"ProtectedCachedMapProxy";
+"MapMarker";
+"ProtectedCachedMapProxy" -> "IMapDataSource" [label="реализует"];
+"RemoteMapDataSource" -> "IMapDataSource" [label="реализует"];
+"ProtectedCachedMapProxy" -> "RemoteMapDataSource" [label="контролирует"];
+}

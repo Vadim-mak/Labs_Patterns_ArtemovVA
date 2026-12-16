@@ -1,0 +1,15 @@
+digraph G {
+rankdir=LR;
+graph [fontname="Arial", labelloc="t", label="Лабораторная работа 8: Цепочка обязанностей (Chain of Responsibility)"];
+node [shape=box, style="rounded", fontname="Arial"];
+edge [fontname="Arial"];
+"MapValidationHandler";
+"CoordinateHandler";
+"NameHandler";
+"UniqueIdHandler";
+"ValidationResult";
+"MapValidationHandler" -> "MapValidationHandler" [label="следующий обработчик"];
+"CoordinateHandler" -> "MapValidationHandler" [label="наследует"];
+"NameHandler" -> "MapValidationHandler" [label="наследует"];
+"UniqueIdHandler" -> "MapValidationHandler" [label="наследует"];
+}

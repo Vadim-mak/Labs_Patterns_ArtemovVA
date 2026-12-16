@@ -1,0 +1,20 @@
+name: Build all laboratory projects
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        lab: [01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 13, 14, 15]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 8.0.x
+      - name: Build Lab${{ matrix.lab }}
+        run: dotnet build Lab${{ matrix.lab }}/src/Lab${{ matrix.lab }}.csproj --configuration Release

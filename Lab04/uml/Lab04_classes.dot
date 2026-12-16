@@ -1,0 +1,19 @@
+digraph G {
+rankdir=LR;
+graph [fontname="Arial", labelloc="t", label="Лабораторная работа 4: Компоновщик (Composite) и Декоратор (Decorator)"];
+node [shape=box, style="rounded", fontname="Arial"];
+edge [fontname="Arial"];
+"MapComponent";
+"MapLayer";
+"LayerGroup";
+"IMarkerView";
+"BasicMarker";
+"MarkerDecorator";
+"LabelDecorator";
+"HighlightDecorator";
+"LayerGroup" -> "MapComponent" [label="композиция"];
+"MapLayer" -> "MapComponent" [label="реализует"];
+"MarkerDecorator" -> "IMarkerView" [label="оборачивает"];
+"LabelDecorator" -> "MarkerDecorator" [label="наследует"];
+"HighlightDecorator" -> "MarkerDecorator" [label="наследует"];
+}

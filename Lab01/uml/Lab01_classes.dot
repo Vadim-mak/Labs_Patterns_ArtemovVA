@@ -1,0 +1,11 @@
+digraph G {
+rankdir=LR;
+graph [fontname="Arial", labelloc="t", label="Лабораторная работа 1: Строитель (Builder)"];
+node [shape=box, style="rounded", fontname="Arial"];
+edge [fontname="Arial"];
+"MapRouteBuilder";
+"MapRoute";
+"MapMarker";
+"MapRouteBuilder" -> "MapRoute" [label="создаёт"];
+"MapRoute" -> "MapMarker" [label="содержит"];
+}
